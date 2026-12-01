@@ -1,0 +1,104 @@
+/* Seletor de tag: aplica estilos diretamente ao corpo inteiro da página */
+body {
+    /* Cor de fundo: pinta toda a tela com um tom de cinza claro (#f0f0f0) */
+    background-color: #f0f0f0;
+
+    /* Família da fonte: define Arial como fonte principal e qualquer fonte sem serifa como alternativa */
+    font-family: Arial, sans-serif;
+
+    /* Layout Flexbox: ativa o modo flexível no body para alinhar elementos filhos facilmente */
+    display: flex;
+
+    /* Alinhamento horizontal: centraliza o cartão no meio da tela (esquerda/direita) */
+    justify-content: center;
+
+    /* Alinhamento vertical: centraliza o cartão no meio da tela (cima/baixo) */
+    align-items: center;
+
+    /* Altura da tela: faz o body ocupar 100% da altura visível da janela (Viewport Height) */
+    height: 100vh;
+}
+
+/* Seletor de classe (.): estiliza a caixa principal do cartão */
+.perfil {
+    /* Cor de fundo: define o fundo do cartão como branco puro */
+    background-color: white;
+
+    /* Largura: fixa a largura do cartão em 300 pixels */
+    width: 300px;
+
+    /* Espaçamento interno: cria uma margem interna de 20 pixels para o conteúdo não encostar nas bordas */
+    padding: 20px;
+
+    /* Arredondamento de borda: arredonda os quatro cantos da caixa em 15 pixels */
+    border-radius: 15px;
+
+    /* Sombra externa: cria uma sombra suave (0px horizontal, 0px vertical, 15px desfoque, preto com 20% opacidade) */
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+    /* Alinhamento de texto: centraliza horizontalmente os textos e elementos inline dentro do cartão */
+    text-align: center;
+}
+
+/* Seletor descendente: estiliza apenas a imagem (<img>) que está dentro da classe .perfil */
+.perfil img {
+    /* Largura da imagem: redimensiona a foto para 100 pixels */
+    width: 100px;
+
+    /* Círculo perfeito: arredonda os cantos em 50%, transformando uma imagem quadrada em redonda */
+    border-radius: 50%;
+
+    /* Margem inferior: cria um espaço externo de 15 pixels abaixo da foto, afastando-a do título */
+    margin-bottom: 15px;
+}
+
+/* Seletor descendente: estiliza apenas o título (<h2>) que está dentro da classe .perfil */
+.perfil h2 {
+    /* Cor do texto: aplica um tom cinza chumbo escuro (#333) ao nome */
+    color: #333;
+
+    /* Margem externa: aplica 10 pixels acima/abaixo e 0 pixels nas laterais do título */
+    margin: 10px 0;
+}
+
+/* Seletor descendente: estiliza apenas o parágrafo (<p>) que está dentro da classe .perfil */
+.perfil p {
+    /* Cor do texto: aplica um cinza médio (#666) para criar hierarquia visual em relação ao nome */
+    color: #666;
+
+    /* Tamanho da fonte: ajusta o texto da descrição para 14 pixels */
+    font-size: 14px;
+}
+
+/* Seletor descendente: estiliza o link (<a>) dentro de .perfil para transformá-lo em um botão */
+.perfil a {
+    /* Exibição híbrida: permite que o link aceite margens verticais e preenchimento interno como uma caixa */
+    display: inline-block;
+
+    /* Margem superior: afasta o botão 10 pixels para baixo em relação ao parágrafo */
+    margin-top: 10px;
+
+    /* Espaçamento interno: cria o corpo do botão (8 pixels em cima/baixo e 12 pixels nas laterais) */
+    padding: 8px 12px;
+
+    /* Cor de fundo do botão: pinta o botão com azul vibrante (#007BFF) */
+    background-color: #007BFF;
+
+    /* Cor do texto: deixa as letras do link brancas */
+    color: white;
+
+    /* Decoração de texto: remove o sublinhado azul padrão dos hiperlinks */
+    text-decoration: none;
+
+    /* Arredondamento de borda: arredonda levemente os cantos do botão em 5 pixels */
+    border-radius: 5px;
+
+    /* Transição suave: prepara uma animação de 0.3 segundos sempre que a cor de fundo mudar */
+    transition: background-color 0.3s ease;
+}
+
+/* Pseudo-classe de estado (:hover): ativada apenas quando o cursor do mouse passa por cima do botão */
+.perfil a:hover {
+    /* Cor de fundo no hover: escurece o azul para #0056b3 suavemente graças à propriedade transition acima */
+    background-color: #0056b3;
+}

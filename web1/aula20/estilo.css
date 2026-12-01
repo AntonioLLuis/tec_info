@@ -1,0 +1,55 @@
+/* Centralização e configuração geral da página */
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Caixa principal do cartão */
+.perfil {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* Foto circular do perfil */
+.perfil img {
+    width: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* Nome do perfil */
+.perfil h2 {
+    color: #333;
+    margin: 10px 0;
+}
+
+/* Descrição ou cargo */
+.perfil p {
+    color: #666;
+    font-size: 14px;
+}
+
+/* Botão de ação (Link estilizado) */
+.perfil a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    background-color: #007BFF;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+/* Efeito ao passar o mouse sobre o botão */
+.perfil a:hover {
+    background-color: #0056b3;
+}

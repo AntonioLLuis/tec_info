@@ -1,0 +1,158 @@
+/* Seletor universal (*): remove margens/espaçamentos padrão do navegador e padroniza o cálculo de tamanho das caixas */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Configurações gerais do corpo da página */
+body {
+    /* Fonte moderna e limpa */
+    font-family: 'Segoe UI', sans-serif;
+    /* Fundo cinza bem claro */
+    background-color: #f4f4f4;
+    /* Cor padrão dos textos */
+    color: #333;
+    /* Espaçamento entre as linhas de texto para facilitar a leitura */
+    line-height: 1.6;
+    /* Espaçamento interno nas bordas da janela (30px topo/base, 15px laterais) */
+    padding: 30px 15px;
+}
+
+/* Estilização conjunta para todos os títulos (h1, h2 e h3) */
+h1, h2, h3 {
+    /* Cor azul destaque */
+    color: #1e90ff;
+    /* Centraliza os títulos */
+    text-align: center;
+    /* Espaço externo abaixo de cada título */
+    margin-bottom: 20px;
+}
+
+/* Caixa branca principal que envolve todo o conteúdo */
+.container {
+    /* Largura máxima de 1000px (em telas menores, encolhe automaticamente) */
+    max-width: 1000px;
+    /* Centraliza a caixa horizontalmente na página */
+    margin: auto;
+    /* Espaçamento interno de 30px em todos os lados */
+    padding: 30px;
+    /* Fundo branco */
+    background: #fff;
+    /* Cantos arredondados */
+    border-radius: 10px;
+    /* Sombra suave ao redor do container */
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+/* Bloco de descrição inicial */
+.descricao {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Parágrafo dentro da descrição */
+.descricao p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* Grade (CSS Grid) que organiza os cartões de projeto */
+.projetos {
+    /* Ativa o layout em grade */
+    display: grid;
+    /* Cria colunas automáticas responsivas com largura mínima de 280px */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    /* Espaçamento (vão) de 20px entre os cartões */
+    gap: 20px;
+    /* Espaço abaixo da grade de projetos */
+    margin-bottom: 40px;
+}
+
+/* Estilo individual de cada cartão de projeto */
+.projeto {
+    /* Borda cinza fina */
+    border: 1px solid #ddd;
+    /* Cantos arredondados */
+    border-radius: 10px;
+    /* Corta qualquer conteúdo (como a imagem) que ultrapasse os cantos arredondados */
+    overflow: hidden;
+    /* Fundo cinza bem suave */
+    background-color: #fafafa;
+    /* Prepara animação suave para o movimento de elevação */
+    transition: transform 0.3s ease;
+}
+
+/* Efeito ao passar o mouse: move o cartão 5 pixels para cima */
+.projeto:hover { transform: translateY(-5px); }
+
+/* Imagem de capa dentro do cartão de projeto */
+.projeto img {
+    /* Ocupa 100% da largura do cartão */
+    width: 100%;
+    /* Altura fixa de 180px */
+    height: 180px;
+    /* Ajusta a imagem para preencher o espaço sem distorcer (recorta o excesso) */
+    object-fit: cover;
+}
+
+/* Área interna de texto do cartão de projeto */
+.projeto-conteudo {
+    padding: 15px;
+}
+
+/* Título e parágrafo dentro do cartão de projeto */
+.projeto h3 { margin-bottom: 10px; font-size: 20px; }
+.projeto p { font-size: 15px; margin-bottom: 15px; }
+
+/* Link "Ver projeto" */
+.projeto a {
+    color: #1e90ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Seções de listas (Habilidades e Formação) */
+.lista { margin-bottom: 30px; }
+
+/* Estilização da lista não ordenada (<ul>) dentro de .lista */
+.lista ul { 
+    /* Transforma as bolinhas padrão da lista em quadrados */
+    list-style: square; 
+    /* Recuo à esquerda para alinhar os marcadores */
+    padding-left: 20px; 
+    color: #444; 
+}
+
+/* Espaçamento entre cada item (<li>) da lista */
+.lista li { margin-bottom: 8px; }
+
+/* Área de links de contato */
+.contato {
+    text-align: center;
+}
+
+/* Links individuais de contato */
+.contato a {
+    margin: 10px;
+    text-decoration: none;
+    color: #1e90ff;
+    font-weight: bold;
+    display: inline-block;
+}
+
+/* Botão/Link "Voltar ao Cartão de Perfil" */
+.voltar {
+    /* Faz o link se comportar como bloco para ocupar a própria linha */
+    display: block;
+    margin-top: 30px;
+    text-align: center;
+    font-weight: bold;
+    text-decoration: none;
+    color: #1e90ff;
+}
+
+/* Sublinha o link de voltar quando o mouse passa por cima */
+.voltar:hover { text-decoration: underline; }
+
+/* Media Query (Responsividade): aplica regras quando a tela tem no máximo 600px (celulares) */
+@media (max-width: 600px) {
+    /* Força a grade de projetos a ter apenas 1 coluna (1fr) */
+    .projetos { grid-template-columns: 1fr; }
+}
